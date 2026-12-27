@@ -1,11 +1,9 @@
+class_name Card
 extends Node2D
 
-@onready var back: Sprite2D = $Back
-@onready var icon: Sprite2D = $Icon
-
 func set_card(color: String, value: String) -> void:
-	back.texture = load("res://assets/%sBack.png" % color)
+	get_node("Back").texture = load("res://assets/%sBack.png" % color)
 	if color == "wild":
-		icon.texture = null
+		get_node("Icon").texture = null
 	else:
-		icon.texture = load("res://assets/%s.png" % value)
+		get_node("Icon").texture = load("res://assets/%s.png" % value)
