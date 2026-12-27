@@ -1,8 +1,24 @@
 [gd_scene format=3 uid="uid://bh0v60vr8syow"]
 
 [ext_resource type="Script" uid="uid://d0hr4m1tqfso6" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="2_player"]
 
 [node name="Main" type="Node2D" unique_id=465473806]
 script = ExtResource("1_0xm2m")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1417564420]
+
+[node name="HumanPlayer" type="Node2D" parent="." groups=["players"]]
+script = ExtResource("2_player")
+
+[node name="ComputerPlayer1" type="Node2D" parent="." groups=["players"]]
+script = ExtResource("2_player")
+is_computer = true
+
+[node name="ComputerPlayer2" type="Node2D" parent="." groups=["players"]]
+script = ExtResource("2_player")
+is_computer = true
+
+[node name="ComputerPlayer3" type="Node2D" parent="." groups=["players"]]
+script = ExtResource("2_player")
+is_computer = true
