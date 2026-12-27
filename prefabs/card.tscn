@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://7kjyo4q1kmih"]
+
+[ext_resource type="Texture2D" uid="uid://badcn4d8yt148" path="res://assets/blackBack.png" id="1_5tooj"]
+[ext_resource type="Script" uid="uid://b52xaykpuby1v" path="res://scripts/card.gd" id="1_hyht8"]
+[ext_resource type="Texture2D" uid="uid://b4thqwj5m16d2" path="res://assets/+4.png" id="2_hyht8"]
+
+[node name="Card" type="Node2D" unique_id=796452196]
+script = ExtResource("1_hyht8")
+
+[node name="Back" type="Sprite2D" parent="." unique_id=2092048790]
+scale = Vector2(2, 2)
+texture = ExtResource("1_5tooj")
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1414517450]
+scale = Vector2(2, 2)
+texture = ExtResource("2_hyht8")
