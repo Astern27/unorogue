@@ -5,12 +5,11 @@
 [ext_resource type="Texture2D" uid="uid://b4thqwj5m16d2" path="res://assets/+4.png" id="2_hyht8"]
 
 [node name="Card" type="Node2D" unique_id=796452196]
+scale = Vector2(2, 2)
 script = ExtResource("1_hyht8")
 
 [node name="Back" type="Sprite2D" parent="." unique_id=2092048790]
-scale = Vector2(2, 2)
 texture = ExtResource("1_5tooj")
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1414517450]
-scale = Vector2(2, 2)
 texture = ExtResource("2_hyht8")

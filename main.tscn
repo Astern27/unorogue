@@ -1,11 +1,8 @@
 [gd_scene format=3 uid="uid://bh0v60vr8syow"]
 
 [ext_resource type="Script" uid="uid://d0hr4m1tqfso6" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://7kjyo4q1kmih" path="res://prefabs/card.tscn" id="2_h2yge"]
 
 [node name="Main" type="Node2D" unique_id=465473806]
 script = ExtResource("1_0xm2m")
-
-[node name="Card" parent="." unique_id=796452196 instance=ExtResource("2_h2yge")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1417564420]
